@@ -61,20 +61,6 @@
   --color-outline: var(--outline-variant);
 }
 
-  --font-display: "Inter", system-ui, sans-serif;
-  --font-label: "Space Grotesk", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
-
-  --space-xs: 12px;
-  --space-sm: 24px;
-  --space-md: 48px;
-  --space-lg: 64px;
-  --space-xl: 96px;
-
-  --max-width: 1120px;
-  --sidebar-width: 320px;
-}
-
 *,
 *::before,
 *::after {
@@ -95,6 +81,9 @@ body {
   background-color: var(--color-background);
   line-height: 1.7;
   letter-spacing: -0.01em;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -220,6 +209,7 @@ img {
   font-size: 1rem;
   color: var(--color-primary);
   letter-spacing: 0;
+  line-height: 1;
 }
 
 .nav__links {
@@ -227,6 +217,8 @@ img {
   display: flex;
   gap: var(--space-sm);
   padding: 0;
+  margin: 0 auto;
+  align-items: center;
 }
 
 .nav__link {
@@ -235,6 +227,7 @@ img {
   font-weight: 500;
   color: var(--color-on-surface-variant);
   letter-spacing: 0.01em;
+  line-height: 1;
 }
 
 .nav__link--active {
@@ -248,6 +241,7 @@ img {
   display: grid;
   grid-template-columns: 1fr var(--sidebar-width);
   gap: var(--space-lg);
+  flex: 1;
 }
 
 .layout__main {
@@ -395,6 +389,7 @@ img {
 .layout--full {
   grid-template-columns: 1fr;
   max-width: 820px;
+  flex: 1;
 }
 
 .layout__main--full {
@@ -482,16 +477,36 @@ img {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
+  padding: 0 var(--space-md);
 }
 
 .nav__right {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  margin-left: auto;
+  margin-left: 0;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav {
+    padding: var(--space-sm) var(--space-sm);
+  }
+
+  .nav__inner {
+    padding: 0 var(--space-sm);
+  }
+
+  .layout {
+    padding: var(--space-sm) var(--space-sm);
+    gap: var(--space-md);
+  }
 }
 
 @media (max-width: 768px) {
+  .nav {
+    padding: var(--space-sm);
+  }
+
   .layout {
     grid-template-columns: 1fr;
     padding: var(--space-sm);
@@ -505,7 +520,28 @@ img {
   .post__title { font-size: 2rem; }
 
   .nav__inner {
-    flex-direction: column;
+    flex-wrap: wrap;
     gap: var(--space-xs);
+    position: relative;
+    padding: 0;
+  }
+
+  .nav__brand {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav__right {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .nav__links {
+    width: 100%;
+    justify-content: center;
   }
 }
