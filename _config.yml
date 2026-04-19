@@ -1,0 +1,23 @@
+title: "The Digital Curator"
+description: "A minimal personal blog with editorial design"
+author: "Boris"
+url: ""
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4002/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4002/" rel="alternate" type="text/html" /><updated>2026-04-19T21:13:11+02:00</updated><id>http://localhost:4002/feed.xml</id><title type="html">The Digital Curator</title><subtitle>A minimal personal blog with editorial design</subtitle><author><name>Boris</name></author><entry><title type="html">First Post — Hello World</title><link href="http://localhost:4002/general/2026/04/19/first-post.html" rel="alternate" type="text/html" title="First Post — Hello World" /><published>2026-04-19T00:00:00+02:00</published><updated>2026-04-19T00:00:00+02:00</updated><id>http://localhost:4002/general/2026/04/19/first-post</id><content type="html" xml:base="http://localhost:4002/general/2026/04/19/first-post.html"><![CDATA[<h2 id="welcome">Welcome</h2>
+
+<p>This is the first post on The Digital Curator. It’s a test of the build pipeline, the layout system, and the editorial design.</p>
+
+<p>Everything you see here is built with Jekyll, styled with custom CSS, and served as static HTML. No frameworks, no CMS, no build step beyond what Jekyll provides.</p>
+
+<h3 id="what-to-expect">What to Expect</h3>
+
+<ul>
+  <li>Technical deep-dives into tools and workflows</li>
+  <li>Notes on design systems and typography</li>
+  <li>Honest assessments of technologies I use daily</li>
+  <li>Occasional essays on software philosophy</li>
+</ul>
+
+<h3 id="the-stack-behind-this-site">The Stack Behind This Site</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Layer</th>
+      <th>Choice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Generator</td>
+      <td>Jekyll 4.4</td>
+    </tr>
+    <tr>
+      <td>Hosting</td>
+      <td>GitHub Pages</td>
+    </tr>
+    <tr>
+      <td>CSS</td>
+      <td>Custom, no framework</td>
+    </tr>
+    <tr>
+      <td>Fonts</td>
+      <td>Inter, Space Grotesk, JetBrains Mono</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="code-example">Code Example</h3>
+
+<p>Here’s a sample of syntax highlighting in action:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">greet</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="sh">"""</span><span class="s">Return a greeting for the given name.</span><span class="sh">"""</span>
+    <span class="k">return</span> <span class="sa">f</span><span class="sh">"</span><span class="s">Hello, </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s">!</span><span class="sh">"</span>
+
+<span class="k">if</span> <span class="n">__name__</span> <span class="o">==</span> <span class="sh">"</span><span class="s">__main__</span><span class="sh">"</span><span class="p">:</span>
+    <span class="nf">print</span><span class="p">(</span><span class="nf">greet</span><span class="p">(</span><span class="sh">"</span><span class="s">World</span><span class="sh">"</span><span class="p">))</span>
+</code></pre></div></div>
+
+<p>And an inline reference: use <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve</code> to preview locally.</p>
+
+<p>Thanks for reading. More soon.</p>]]></content><author><name>Boris</name></author><category term="general" /><summary type="html"><![CDATA[Welcome]]></summary></entry></feed>
