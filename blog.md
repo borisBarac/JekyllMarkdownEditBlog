@@ -17,5 +17,6 @@ Notes, essays, and technical write-ups. No schedule, no algorithm — just thing
   {% if post.excerpt %}
   <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
   {% endif %}
+  <a href="{{ post.url | relative_url }}" class="post-item__read-more">Read more &rarr;</a>
 </article>
 {% endfor %}

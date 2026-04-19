@@ -27,4 +27,4 @@ Ship less, mean more. Every line of code should justify its existence. Every des
 
 ---
 
-*Get in touch — links are in the sidebar.*
+*Get in touch — links are in the sidebar. Read my latest writing on the [Blog](/blog/).*

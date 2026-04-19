@@ -15,3 +15,18 @@ layout: default
     {{ content }}
   </div>
 </article>
+
+<nav class="post__nav">
+  {% if page.previous %}
+  <a href="{{ page.previous.url | relative_url }}" class="post__nav-item post__nav-item--prev">
+    <span class="post__nav-label">&larr; Older</span>
+    <span class="post__nav-title">{{ page.previous.title }}</span>
+  </a>
+  {% endif %}
+  {% if page.next %}
+  <a href="{{ page.next.url | relative_url }}" class="post__nav-item post__nav-item--next">
+    <span class="post__nav-label">Newer &rarr;</span>
+    <span class="post__nav-title">{{ page.next.title }}</span>
+  </a>
+  {% endif %}
+</nav>
